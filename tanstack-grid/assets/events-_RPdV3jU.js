@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-9C0vUP4u.js";var t=e({createEventBus:()=>n}),n=()=>{let e=new Map,t=new Set;return{publish(n){for(let t of e.get(n.type)??[])t(n);for(let e of t)e(n)},subscribe(t,n){let r=e.get(t);return r||e.set(t,r=new Set),r.add(n),()=>void r.delete(n)},tap(e){return t.add(e),()=>void t.delete(e)}}};export{t as n,n as t};

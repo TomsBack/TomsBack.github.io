@@ -1,0 +1,36 @@
+var e=`export const meta = {
+    id: "file-manager",
+    title: "File manager",
+    description:
+        "A working file explorer: folders, Trash, undo, drag in and out. Drag files onto a folder, press Ctrl+X then Ctrl+V, Delete then Ctrl+Z, or turn on Big drive.",
+    section: "Apps",
+    order: 3.5,
+    features: [
+        "Tree data",
+        "Rename in place",
+        "Drag to move",
+        "Drops from outside",
+        "Drag out",
+        "Context menu",
+        "Cell key events",
+        "Pinned rows",
+        "setCellValues",
+        "Persistence",
+        "Column chooser",
+        "Custom theme",
+    ],
+    keywords: [
+        "Explorer",
+        "Breadcrumb",
+        "Folders first",
+        "Preview",
+        "Trash",
+        "Undo",
+        "Type-ahead",
+        "rowDragColumn",
+        "onExternalRowDrop",
+        "getSubRows",
+        "pinnedRows",
+    ],
+} as const;
+`;export{e as default};

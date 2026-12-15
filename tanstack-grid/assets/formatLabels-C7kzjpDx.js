@@ -1,0 +1,1 @@
+var e={csv:`CSV`,xlsx:`Excel`,pdf:`PDF`};export{e as t};

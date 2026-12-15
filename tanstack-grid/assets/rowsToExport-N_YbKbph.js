@@ -1,0 +1,1 @@
+var e=({table:e})=>{let t=[],n=e=>{for(let r of e)t.push(r.id),r.subRows.length>0&&r.getIsExpanded()&&n(r.subRows)};return n(e.getSortedRowModel().rows),t};export{e as t};

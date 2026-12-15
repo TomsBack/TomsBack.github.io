@@ -1,0 +1,1 @@
+var e={loadFailed:`読み込みに失敗しました`,progressLoadingRows:`行を読み込み中`,progressBuildingIndexes:`インデックスを作成中`,progressIndexing:`インデックス作成中`,progressLoadingCache:`キャッシュを読み込み中`,progressSaving:`保存中`,progressRemainingRows:`残りの行`,progressReady:`準備完了`,loadingGroup:`グループを読み込み中`,progressPreparing:`データを準備中`,refreshFailed:`更新に失敗しました`,openElsewhere:`別のタブで使用中`};export{e as default};

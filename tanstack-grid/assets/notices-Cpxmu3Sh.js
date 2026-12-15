@@ -1,0 +1,1 @@
+var e={toolbarFiltersFailed:`Bộ lọc gặp lỗi`,toolbarColumnChooserFailed:`Bộ chọn cột gặp lỗi`,autofitFailed:`Tự động điều chỉnh thất bại`,copyFailed:`Sao chép thất bại`,exportFailed:`Xuất thất bại`,copiedSome:(e,t)=>`Đã sao chép ${e}/${t} hàng`};export{e as default};

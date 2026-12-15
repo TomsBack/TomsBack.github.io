@@ -1,0 +1,1 @@
+var e={importButton:`درون‌ریزی`,importDropPrompt:`فایل را برای درون‌ریزی رها کنید`,importSheets:`برگه‌ها`,importSheetRows:(e,t)=>`${t} ردیف`,importRowsRead:`ردیف‌های خوانده‌شده`,importFailed:e=>`درون‌ریزی ناموفق بود: ${e}`,importNeedFormat:`فایل .xlsx، .csv یا .tsv لازم است`,importPasswordProtected:`فایل رمز دارد`,importCancel:`انصراف`,importClose:`بستن`};export{e as default};

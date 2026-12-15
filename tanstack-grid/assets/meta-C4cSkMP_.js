@@ -1,0 +1,36 @@
+var e=`export const meta = {
+    id: "keyboard",
+    title: "Keyboard and screen readers",
+    description:
+        "Keyboard use with one Tab stop and row numbers read aloud. Click Before the grid, press Tab, move with the arrows, then press Shift+F10.",
+    section: "Features",
+    order: 5.2,
+    category: "Keys, menus and languages",
+    features: [
+        "One Tab stop",
+        "Tab modes",
+        "Key map",
+        "Shift+F10 menu",
+        "Header keys",
+        "Row and column counts",
+        "Row wrap",
+        "Shortcuts",
+        "Announcements",
+        "Row headers",
+        "Test ids",
+    ],
+    keywords: [
+        "rowHeader",
+        "testIds",
+        "data-testid",
+        "aria-rowcount",
+        "aria-colcount",
+        "aria-rowindex",
+        "aria-labelledby",
+        "Accessibility",
+        "a11y",
+        "Screen reader",
+        "Focus",
+    ],
+} as const;
+`;export{e as default};

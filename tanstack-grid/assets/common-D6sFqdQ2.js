@@ -1,0 +1,1 @@
+var e={cancel:`Ακύρωση`,retry:`Επανάληψη`,loading:`Φόρτωση`,rangeFrom:`Από`,rangeTo:`Έως`,clearFilter:`Εκκαθάριση φίλτρου`,filters:`Φίλτρα`};export{e as default};

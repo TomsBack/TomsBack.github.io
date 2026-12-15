@@ -1,0 +1,40 @@
+var e=`export const meta = {
+    id: "around-the-world",
+    title: "Around the world",
+    description:
+        "One store's products in 42 languages, each with its own formats. Pick Hebrew or Persian to flip the page, then try Japanese or Thai.",
+    section: "Apps",
+    order: 2.4,
+    category: "Keys, menus and languages",
+    highlights: [
+        "Pick Hebrew or Persian",
+        "Try Japanese or Thai",
+        "Compare prices and dates across languages",
+    ],
+    docs: ["localization#using-a-pack", "localization#what-follows-the-language"],
+    features: [
+        "42 languages",
+        "Right to left",
+        "Local currencies",
+        "Local dates",
+        "Local digits",
+        "Language picker",
+    ],
+    keywords: [
+        "locale",
+        "GridLocale",
+        "dir",
+        "rtl",
+        "stylis-plugin-rtl",
+        "Intl.NumberFormat",
+        "Intl.DateTimeFormat",
+        "Persian",
+        "Hebrew",
+        "Urdu",
+        "Native digits",
+        "Buddhist calendar",
+        "i18n",
+        "Translation",
+    ],
+} as const;
+`;export{e as default};

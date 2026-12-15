@@ -1,0 +1,1 @@
+var e=class extends Error{status;detail;code;constructor(e,t={}){super(e),this.name=`DataSourceError`,this.status=t.status,this.detail=t.detail,this.code=t.code}};export{e as t};

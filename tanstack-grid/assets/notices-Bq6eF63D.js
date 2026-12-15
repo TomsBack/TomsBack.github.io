@@ -1,0 +1,1 @@
+var e={toolbarFiltersFailed:`フィルターに失敗しました`,toolbarColumnChooserFailed:`列の選択に失敗しました`,autofitFailed:`自動調整に失敗しました`,copyFailed:`コピーに失敗しました`,exportFailed:`エクスポートに失敗しました`,copiedSome:(e,t)=>`${t} 行中 ${e} 行をコピーしました`};export{e as default};

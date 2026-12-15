@@ -1,0 +1,1 @@
+var e={cancel:`Бас тарту`,retry:`Қайталау`,loading:`Жүктелуде`,rangeFrom:`Бастап`,rangeTo:`Дейін`,clearFilter:`Сүзгіні тазалау`,filters:`Сүзгілер`};export{e as default};

@@ -1,0 +1,153 @@
+var e=`import { csCZ, enUS } from "../../../../../index";
+
+const fmt = (lang: "en" | "cs") => {
+    const tag = lang === "cs" ? "cs-CZ" : "en-US";
+    const whole = new Intl.NumberFormat(tag);
+    const money = new Intl.NumberFormat(tag, { style: "currency", currency: "USD" });
+    const percent = new Intl.NumberFormat(tag, { style: "percent", maximumFractionDigits: 0 });
+    const date = new Intl.DateTimeFormat(tag, { dateStyle: "medium" });
+    return {
+        num: (v: number) => whole.format(v),
+        money: (v: number) => money.format(v),
+        percent: (v: number) => percent.format(v),
+        date: (v: Date) => date.format(v),
+    };
+};
+
+const EN = fmt("en");
+const CS = fmt("cs");
+
+const en = {
+    ...EN,
+    title: "Catalog",
+    list: "List",
+    cards: "Cards",
+    view: "View",
+    lowStock: "Low stock",
+    raise: "Price +5%",
+    lower: "Price -5%",
+    reorderSelected: "Reorder selected",
+    reorder: "Reorder",
+    stock: "Stock",
+    copySku: "Copy SKU",
+    discontinue: "Discontinue",
+    openSupplier: "Supplier",
+    loading: "Loading",
+    products: (count: number) => \`\${EN.num(count)} products\`,
+    status: { active: "Active", seasonal: "Seasonal", discontinued: "Discontinued" },
+    stockState: { out: "Out", low: "Low", ok: "In stock" },
+    fields: {
+        image: "Picture",
+        name: "Name",
+        sku: "SKU",
+        category: "Category",
+        subcategory: "Subcategory",
+        status: "Status",
+        price: "Price",
+        cost: "Cost",
+        margin: "Margin",
+        stockTotal: "Stock",
+        sales: "Sales, 12 months",
+        rating: "Rating",
+        supplierName: "Supplier",
+        leadTimeDays: "Lead time (days)",
+        launched: "Launched",
+        weightKg: "Weight (kg)",
+        actions: "Actions",
+        warehouse: "Warehouse",
+        region: "Region",
+        onHand: "On hand",
+        reorderPoint: "Reorder point",
+        cover: "Days of cover",
+        state: "State",
+    },
+    facts: {
+        supplier: "Supplier",
+        leadTime: "Lead time",
+        days: (count: number) => \`\${EN.num(count)} days\`,
+        weight: "Weight",
+        launched: "Launched",
+        margin: "Margin",
+        totalStock: "Total stock",
+    },
+    needMin: (value: string) => \`Need \${value} or more\`,
+    needMax: (value: string) => \`Need \${value} or less\`,
+    needCents: "Need 2 decimals or fewer",
+    needNumber: "Need a number",
+    needWhole: "Need a whole number of 0 or more",
+    stockSaved: (sku: string, warehouse: string) => \`Stock saved: \${sku}, \${warehouse}\`,
+    pricesChanged: (count: number) => \`Prices changed: \${EN.num(count)} products\`,
+    skuCopied: (sku: string) => \`SKU copied: \${sku}\`,
+    stockMoved: "Stock moved",
+    grid: enUS,
+};
+
+export type CatalogText = typeof en;
+
+const cs: CatalogText = {
+    ...CS,
+    title: "Katalog",
+    list: "Seznam",
+    cards: "Karty",
+    view: "Zobrazení",
+    lowStock: "Nízké zásoby",
+    raise: "Cena +5 %",
+    lower: "Cena -5 %",
+    reorderSelected: "Objednat vybrané",
+    reorder: "Objednat",
+    stock: "Zásoby",
+    copySku: "Kopírovat kód",
+    discontinue: "Ukončit prodej",
+    openSupplier: "Dodavatel",
+    loading: "Načítání",
+    products: (count) => \`\${CS.num(count)} produktů\`,
+    status: { active: "Aktivní", seasonal: "Sezónní", discontinued: "Ukončený" },
+    stockState: { out: "Vyprodáno", low: "Málo", ok: "Skladem" },
+    fields: {
+        image: "Obrázek",
+        name: "Název",
+        sku: "Kód",
+        category: "Kategorie",
+        subcategory: "Podkategorie",
+        status: "Stav",
+        price: "Cena",
+        cost: "Náklad",
+        margin: "Marže",
+        stockTotal: "Zásoby",
+        sales: "Prodej, 12 měsíců",
+        rating: "Hodnocení",
+        supplierName: "Dodavatel",
+        leadTimeDays: "Dodací lhůta (dny)",
+        launched: "Uvedeno",
+        weightKg: "Hmotnost (kg)",
+        actions: "Akce",
+        warehouse: "Sklad",
+        region: "Region",
+        onHand: "Skladem",
+        reorderPoint: "Bod objednávky",
+        cover: "Dny pokrytí",
+        state: "Stav",
+    },
+    facts: {
+        supplier: "Dodavatel",
+        leadTime: "Dodací lhůta",
+        days: (count) => \`\${CS.num(count)} dní\`,
+        weight: "Hmotnost",
+        launched: "Uvedeno",
+        margin: "Marže",
+        totalStock: "Zásoby celkem",
+    },
+    needMin: (value) => \`Nutno \${value} nebo více\`,
+    needMax: (value) => \`Nutno \${value} nebo méně\`,
+    needCents: "Nutno nejvýše 2 desetinná místa",
+    needNumber: "Nutno číslo",
+    needWhole: "Nutno celé číslo od 0",
+    stockSaved: (sku, warehouse) => \`Zásoby uloženy: \${sku}, \${warehouse}\`,
+    pricesChanged: (count) => \`Ceny změněny: \${CS.num(count)} produktů\`,
+    skuCopied: (sku) => \`Kód zkopírován: \${sku}\`,
+    stockMoved: "Zásoby změněny",
+    grid: csCZ,
+};
+
+export const catalogText = (language: "en" | "cs"): CatalogText => (language === "cs" ? cs : en);
+`;export{e as default};

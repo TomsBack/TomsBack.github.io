@@ -1,0 +1,1 @@
+var e=new Set,t=t=>t.atoms.detailPanelExpandedRowIds?.get()??e,n=(e,t,n)=>e.options.onDetailPanelExpandedRowIdsChange?.(e=>{let r=n??!e.has(t);if(r===e.has(t))return e;let i=new Set(e);return r?i.add(t):i.delete(t),i});export{n,t};

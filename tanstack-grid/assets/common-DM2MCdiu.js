@@ -1,0 +1,1 @@
+var e={cancel:`Batal`,retry:`Coba lagi`,loading:`Memuat`,rangeFrom:`Dari`,rangeTo:`Sampai`,clearFilter:`Hapus filter`,filters:`Filter`};export{e as default};

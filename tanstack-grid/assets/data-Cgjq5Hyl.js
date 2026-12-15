@@ -1,0 +1,1 @@
+var e={loadFailed:`加载失败`,progressLoadingRows:`正在加载行`,progressBuildingIndexes:`正在建立索引`,progressIndexing:`正在索引`,progressLoadingCache:`正在加载缓存`,progressSaving:`正在保存`,progressRemainingRows:`剩余行`,progressReady:`就绪`,loadingGroup:`正在加载分组`,progressPreparing:`正在准备数据`,refreshFailed:`刷新失败`,openElsewhere:`已在其他标签页中打开`};export{e as default};

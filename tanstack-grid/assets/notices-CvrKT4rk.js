@@ -1,0 +1,1 @@
+var e={toolbarFiltersFailed:`Suodattimien avaaminen epäonnistui`,toolbarColumnChooserFailed:`Sarakevalitsimen avaaminen epäonnistui`,autofitFailed:`Leveyden sovitus epäonnistui`,copyFailed:`Kopiointi epäonnistui`,exportFailed:`Vienti epäonnistui`,copiedSome:(e,t)=>`Kopioitu ${e} / ${t} riviä`};export{e as default};

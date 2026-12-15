@@ -1,0 +1,1 @@
+var e={cancel:`انصراف`,retry:`تلاش دوباره`,loading:`در حال بارگذاری`,rangeFrom:`از`,rangeTo:`تا`,clearFilter:`پاک کردن فیلتر`,filters:`فیلترها`};export{e as default};

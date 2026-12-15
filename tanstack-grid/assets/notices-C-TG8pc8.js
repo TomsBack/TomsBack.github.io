@@ -1,0 +1,1 @@
+var e={toolbarFiltersFailed:`A szűrők megnyitása nem sikerült`,toolbarColumnChooserFailed:`Az oszlopválasztó megnyitása nem sikerült`,autofitFailed:`Az automatikus illesztés nem sikerült`,copyFailed:`A másolás nem sikerült`,exportFailed:`Az exportálás nem sikerült`,copiedSome:(e,t)=>`${e} sor másolva ${t} sorból`};export{e as default};

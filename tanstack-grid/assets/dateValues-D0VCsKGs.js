@@ -1,0 +1,1 @@
+var e=(e,t,n)=>!e||Number.isNaN(t)?new Date(t):e.fromEpochMs(t,n!==void 0&&e.isDate(n)?n:void 0);export{e as t};

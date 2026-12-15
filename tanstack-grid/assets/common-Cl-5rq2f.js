@@ -1,0 +1,1 @@
+var e={cancel:`Hủy`,retry:`Thử lại`,loading:`Đang tải`,rangeFrom:`Từ`,rangeTo:`Đến`,clearFilter:`Xóa bộ lọc`,filters:`Bộ lọc`};export{e as default};

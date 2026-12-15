@@ -1,0 +1,35 @@
+var e=`export const meta = {
+    id: "atlas",
+    title: "Atlas workspace",
+    description:
+        "A whole retail back office in one workspace. Open a customer, jump to their orders, split two modules side by side, then press Ctrl+K or search everything at the top.",
+    section: "Apps",
+    order: 0,
+    features: [
+        "Workspace",
+        "1,000,000 customers",
+        "IndexedDB",
+        "Offline sync",
+        "Split view",
+        "Global search",
+        "Command palette",
+        "Saved layouts",
+        "Card layout",
+        "Detail panels",
+        "Charts",
+        "Pinned rows",
+    ],
+    keywords: [
+        "GridPaletteProvider",
+        "pinnedRows",
+        "renderDetailPanel",
+        "cardLayout",
+        "createIdbDataSource",
+        "offline",
+        "chartsIntegration",
+        "openChart",
+        "aggregationModel",
+        "theme defaultProps",
+    ],
+} as const;
+`;export{e as default};

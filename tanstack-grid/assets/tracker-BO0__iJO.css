@@ -1,0 +1,1 @@
+.tracker-person{align-items:center;gap:8px;min-width:0;display:flex}.tracker-progress{align-items:center;gap:8px;width:100%;display:flex}.tracker-progress>:first-child{flex-grow:1}.tracker-progress>:last-child{text-align:right;min-width:36px}.tracker-overdue{color:var(--tg-error,#d32f2f);align-items:center;gap:4px;font-weight:500;display:inline-flex}

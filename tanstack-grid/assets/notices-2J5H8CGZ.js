@@ -1,0 +1,1 @@
+var e={toolbarFiltersFailed:`필터를 열지 못했습니다`,toolbarColumnChooserFailed:`열 선택을 열지 못했습니다`,autofitFailed:`너비를 맞추지 못했습니다`,copyFailed:`복사하지 못했습니다`,exportFailed:`내보내지 못했습니다`,copiedSome:(e,t)=>`${t}개 행 중 ${e}개를 복사했습니다`};export{e as default};

@@ -1,0 +1,1 @@
+var e={toolbarFiltersFailed:`Filter gagal`,toolbarColumnChooserFailed:`Pemilih kolom gagal`,autofitFailed:`Penyesuaian otomatis gagal`,copyFailed:`Gagal menyalin`,exportFailed:`Ekspor gagal`,copiedSome:(e,t)=>`${e} dari ${t} baris disalin`};export{e as default};

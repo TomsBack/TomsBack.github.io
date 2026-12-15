@@ -1,0 +1,1 @@
+import{i as e,n as t}from"./rolldown-runtime-9C0vUP4u.js";import{y as n}from"./vendor-dnd-B-EVtwYg.js";var r=t({OrdersContext:()=>a,useOrders:()=>o}),i=e(n(),1),a=(0,i.createContext)(null),o=()=>{let e=(0,i.use)(a);if(!e)throw Error(`useOrders outside the orders module`);return e};export{r as n,o as r,a as t};

@@ -1,0 +1,1 @@
+var e={importButton:`นำเข้า`,importDropPrompt:`วางไฟล์เพื่อนำเข้า`,importSheets:`แผ่นงาน`,importSheetRows:(e,t)=>`${t} แถว`,importRowsRead:`แถวที่อ่านแล้ว`,importFailed:e=>`นำเข้าไม่สำเร็จ: ${e}`,importNeedFormat:`ต้องเป็นไฟล์ .xlsx, .csv หรือ .tsv`,importPasswordProtected:`ไฟล์ถูกป้องกันด้วยรหัสผ่าน`,importCancel:`ยกเลิก`,importClose:`ปิด`};export{e as default};

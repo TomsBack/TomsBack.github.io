@@ -1,0 +1,38 @@
+var e=`export const meta = {
+    id: "server-source",
+    title: "Server source",
+    description:
+        "Rows loaded page by page from a pretend server with 10,000 orders. Raise the delay or turn on failures, then change pages, pick Polling 2 s and watch Requests, or pick Live changes 1 s and watch cells flash.",
+    section: "Big data",
+    order: 5,
+    category: "Servers and live data",
+    features: [
+        "Server rows",
+        "Latency",
+        "Failures",
+        "Error callback",
+        "Cache",
+        "Abort",
+        "Saves",
+        "Polling",
+        "Live changes",
+        "Grid cache",
+        "Estimated total",
+    ],
+    keywords: [
+        "createServerDataSource",
+        "DataSource",
+        "pollInterval",
+        "subscribe",
+        "pushTransport",
+        "subscribeUrl",
+        "applyServerTransaction",
+        "dataSourceCache",
+        "GridDataSourceCacheDefault",
+        "flashOnUpdate",
+        "refresh",
+        "onDataSourceError",
+        "estimatedRowCount",
+    ],
+} as const;
+`;export{e as default};

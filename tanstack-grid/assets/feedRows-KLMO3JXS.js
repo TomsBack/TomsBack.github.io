@@ -1,0 +1,1 @@
+var e={kind:`unread`,id:`unread`},t=e=>new Date(e).toISOString().slice(0,10);function n(n,r,i){let a=[],o=``;for(let s of n){let n=t(s.at);if(n!==o){o=n;let e=i.get(s.id);e||(e={kind:`day`,id:`day-${s.id}`,at:Date.parse(n)},i.set(s.id,e)),a.push(e)}s.id===r&&a.push(e),a.push(s)}return a}export{n as feedRows};

@@ -1,0 +1,1 @@
+var e=(e,t,n,r)=>{let i=new Set(t),a=new Set(n),o=e.filter(e=>!i.has(e)),s=-1;for(let e=0;e<o.length&&!(a.has(o[e])&&(s=r?e+1:e,!r));e++);return s<0?[...e]:(o.splice(s,0,...e.filter(e=>i.has(e))),o)};export{e as t};

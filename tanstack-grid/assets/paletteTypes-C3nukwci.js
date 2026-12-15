@@ -1,0 +1,1 @@
+var e=new WeakMap,t=t=>{let n=e.get(t);if(!n)return[];let r=[];for(let e of n)r.push(...e());return r},n=`tg-palette-open`;export{t as n,n as t};

@@ -1,0 +1,1 @@
+var e={toolbarFiltersFailed:`فیلترها بارگذاری نشدند`,toolbarColumnChooserFailed:`انتخاب‌گر ستون بارگذاری نشد`,autofitFailed:`تنظیم خودکار ناموفق بود`,copyFailed:`کپی ناموفق بود`,exportFailed:`خروجی گرفتن ناموفق بود`,copiedSome:(e,t)=>`${e} ردیف از ${t} کپی شد`};export{e as default};

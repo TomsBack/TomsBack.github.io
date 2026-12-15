@@ -1,0 +1,1 @@
+var e={toolbarFiltersFailed:`篩選失敗`,toolbarColumnChooserFailed:`欄選擇器失敗`,autofitFailed:`自動調整失敗`,copyFailed:`複製失敗`,exportFailed:`匯出失敗`,copiedSome:(e,t)=>`已複製 ${e} / ${t} 列`};export{e as default};

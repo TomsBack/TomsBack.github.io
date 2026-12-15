@@ -1,0 +1,1 @@
+var e={cancel:`Скасаваць`,retry:`Паўтарыць`,loading:`Загрузка`,rangeFrom:`Ад`,rangeTo:`Да`,clearFilter:`Ачысціць фільтр`,filters:`Фільтры`};export{e as default};

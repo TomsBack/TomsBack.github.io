@@ -1,0 +1,1 @@
+var e={importButton:`导入`,importDropPrompt:`拖放文件以导入`,importSheets:`工作表`,importSheetRows:(e,t)=>`${t} 行`,importRowsRead:`已读取的行`,importFailed:e=>`导入失败: ${e}`,importNeedFormat:`需要 .xlsx、.csv 或 .tsv 文件`,importPasswordProtected:`文件受密码保护`,importCancel:`取消`,importClose:`关闭`};export{e as default};

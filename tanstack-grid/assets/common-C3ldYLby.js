@@ -1,0 +1,1 @@
+var e={cancel:`ביטול`,retry:`נסה שוב`,loading:`טוען`,rangeFrom:`מ־`,rangeTo:`עד`,clearFilter:`נקה מסנן`,filters:`מסננים`};export{e as default};

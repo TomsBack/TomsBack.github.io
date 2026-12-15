@@ -1,0 +1,1 @@
+var e={toolbarFiltersFailed:`Filtri se nisu otvorili`,toolbarColumnChooserFailed:`Odabir stupaca se nije otvorio`,autofitFailed:`Automatsko prilagođavanje nije uspjelo`,copyFailed:`Kopiranje nije uspjelo`,exportFailed:`Izvoz nije uspio`,copiedSome:(e,t)=>`Kopirano redaka: ${e} od ${t}`};export{e as default};

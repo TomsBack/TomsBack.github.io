@@ -1,0 +1,47 @@
+var e=`export const meta = {
+    id: "live-operations",
+    title: "Live operations",
+    description:
+        "A fleet of 5,000 server instances updating live over an event stream. Show Not healthy and watch instances leave as they recover, press Restart down instances, drop the stream, or change the cache and page back and forth.",
+    section: "Apps",
+    order: 2.5,
+    category: "Servers and live data",
+    highlights: [
+        "Show Down, then Restart down instances",
+        "Drop the stream and watch it reconnect",
+        "Pick Grid cache and page back and forth",
+        "Scroll the instances sideways",
+    ],
+    docs: [
+        "data-source#live-changes-from-the-server",
+        "data-source#caching-and-throttling",
+        "columns#aligned-grids",
+        "interaction#selectors",
+    ],
+    features: [
+        "Server rows",
+        "Event stream",
+        "Push updates",
+        "Rows leave filters",
+        "Reconnect",
+        "Cache modes",
+        "Aligned grids",
+        "Selectors",
+    ],
+    keywords: [
+        "createServerDataSource",
+        "pushTransport",
+        "subscribeUrl",
+        "eventSourceTransport",
+        "Server-Sent Events",
+        "SSE",
+        "mapPush",
+        "dataSourceCache",
+        "GridDataSourceCacheDefault",
+        "alignedGrids",
+        "useGridSelector",
+        "gridRowCountSelector",
+        "flashOnUpdate",
+    ],
+} as const;
+`;export{e as default};

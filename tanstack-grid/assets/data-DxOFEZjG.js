@@ -1,0 +1,1 @@
+var e={loadFailed:`불러오지 못했습니다`,progressLoadingRows:`행을 불러오는 중`,progressBuildingIndexes:`인덱스를 만드는 중`,progressIndexing:`인덱싱`,progressLoadingCache:`캐시를 불러오는 중`,progressSaving:`저장 중`,progressRemainingRows:`남은 행`,progressReady:`준비됨`,loadingGroup:`그룹을 불러오는 중`,progressPreparing:`데이터 준비 중`,refreshFailed:`새로고침하지 못했습니다`,openElsewhere:`다른 탭에서 열려 있음`};export{e as default};

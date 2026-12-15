@@ -1,0 +1,1 @@
+var e={toolbarFiltersFailed:`ตัวกรองทำงานไม่สำเร็จ`,toolbarColumnChooserFailed:`ตัวเลือกคอลัมน์ทำงานไม่สำเร็จ`,autofitFailed:`ปรับอัตโนมัติไม่สำเร็จ`,copyFailed:`คัดลอกไม่สำเร็จ`,exportFailed:`ส่งออกไม่สำเร็จ`,copiedSome:(e,t)=>`คัดลอกแล้ว ${e} จาก ${t} แถว`};export{e as default};

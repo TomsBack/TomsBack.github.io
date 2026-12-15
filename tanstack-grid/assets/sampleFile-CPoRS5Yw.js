@@ -1,0 +1,2 @@
+import{d as e,f as t}from"./entities-Bv6yKJp6.js";var n=2e3,r=e=>e.toLocaleString(`cs-CZ`,{minimumFractionDigits:2,maximumFractionDigits:2});function i(){let i=[`Kód;Název;Kategorie;Cena;Změna;Platí od`];for(let a=0;a<n;a++){let n=t(a*25),o=Math.round((e(61,a)*.16-.05)*1e3)/10,s=n.price*23.5*(1+o/100),c=1+Math.floor(e(62,a)*28),l=1+Math.floor(e(63,a)*3);i.push([n.sku,n.name,n.category,r(s),`${r(o)} %`,`${c}. ${l}. 2027`].join(`;`))}return new File([i.join(`\r
+`)],`meridian-cenik-2027.csv`,{type:`text/csv`})}export{i as samplePriceList};

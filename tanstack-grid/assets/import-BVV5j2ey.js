@@ -1,0 +1,1 @@
+var e={importButton:`Nhập`,importDropPrompt:`Thả tệp để nhập`,importSheets:`Trang tính`,importSheetRows:(e,t)=>`${t} hàng`,importRowsRead:`Hàng đã đọc`,importFailed:e=>`Nhập thất bại: ${e}`,importNeedFormat:`Cần tệp .xlsx, .csv hoặc .tsv`,importPasswordProtected:`Tệp được bảo vệ bằng mật khẩu`,importCancel:`Hủy`,importClose:`Đóng`};export{e as default};

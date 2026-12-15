@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-9C0vUP4u.js";var t=e({atlasLanguage:()=>r,languageTag:()=>o,localized:()=>a,setAtlasLanguage:()=>i,textIn:()=>s}),n=`en`,r=()=>n,i=e=>{n=e},a=(e,t)=>n===`cs`?t:e,o=e=>e===`cs`?`cs-CZ`:`en-US`,s=(e,t)=>typeof e==`string`?e:e[t];export{i as a,a as i,o as n,s as o,t as r,r as t};

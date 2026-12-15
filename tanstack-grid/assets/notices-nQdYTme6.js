@@ -1,0 +1,1 @@
+var e={toolbarFiltersFailed:`Сүзгілерді ашу мүмкін болмады`,toolbarColumnChooserFailed:`Бағандарды таңдау тақтасын ашу мүмкін болмады`,autofitFailed:`Енін автоматты түрде таңдау сәтсіз аяқталды`,copyFailed:`Көшіру сәтсіз аяқталды`,exportFailed:`Экспорт сәтсіз аяқталды`,copiedSome:(e,t)=>`${t} жолдың ${e} көшірілді`};export{e as default};

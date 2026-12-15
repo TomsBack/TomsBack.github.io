@@ -1,0 +1,1 @@
+var e=/([0-9]+)/,t=t=>{let n=!1;for(let r of t){if(Object.prototype.toString.call(r)===`[object Date]`)return`datetime`;if(typeof r==`string`&&(n=!0,r.split(e).length>1))return`alphanumeric`}return n?`text`:`basic`};export{t};

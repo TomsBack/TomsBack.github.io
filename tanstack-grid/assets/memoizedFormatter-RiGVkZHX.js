@@ -1,0 +1,1 @@
+function e(e,t=1024){if(t<=0||Number.isNaN(t))return t=>e(t);let n=new Map,r=!1,i,a;return o=>{if(r&&(o===i||o!==o&&i!==i))return a;let s=n.get(o);if(s!==void 0||n.has(o))return n.delete(o),n.set(o,s),r=!0,i=o,a=s,s;let c=e(o);if(n.set(o,c),n.size>t){let e=n.keys().next().value;n.delete(e)}return r=!0,i=o,a=c,c}}export{e as t};

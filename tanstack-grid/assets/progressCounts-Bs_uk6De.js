@@ -1,0 +1,1 @@
+var e=e=>Number.isFinite(e)&&e>=0,t=e=>e.phase!==`error`&&(e.message??(e.phase===`ingesting`?`Loading rows`:``))===`Loading rows`,n=n=>n&&t(n)&&e(n.total)?n.total:void 0,r=t=>{let{processed:n,total:r}=t;if(e(n)&&e(r))return Math.min(100,n/Math.max(1,r)*100)};export{n as i,t as n,r,e as t};

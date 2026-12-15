@@ -1,0 +1,1 @@
+var e={importButton:`Impor`,importDropPrompt:`Letakkan file untuk diimpor`,importSheets:`Lembar`,importSheetRows:(e,t)=>`${t} baris`,importRowsRead:`Baris dibaca`,importFailed:e=>`Impor gagal: ${e}`,importNeedFormat:`Perlu .xlsx, .csv, atau .tsv`,importPasswordProtected:`File dilindungi kata sandi`,importCancel:`Batal`,importClose:`Tutup`};export{e as default};

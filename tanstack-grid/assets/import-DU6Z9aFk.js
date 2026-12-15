@@ -1,0 +1,1 @@
+var e={importButton:`インポート`,importDropPrompt:`ファイルをドロップしてインポート`,importSheets:`シート`,importSheetRows:(e,t)=>`${t} 行`,importRowsRead:`読み込んだ行`,importFailed:e=>`インポートに失敗しました: ${e}`,importNeedFormat:`.xlsx、.csv、.tsv ファイルが必要です`,importPasswordProtected:`ファイルはパスワードで保護されています`,importCancel:`キャンセル`,importClose:`閉じる`};export{e as default};

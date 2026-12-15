@@ -1,0 +1,1 @@
+var e={toolbarFiltersFailed:`Filters mislukt`,toolbarColumnChooserFailed:`Kolomkeuze mislukt`,autofitFailed:`Automatisch passend maken mislukt`,copyFailed:`Kopiëren mislukt`,exportFailed:`Exporteren mislukt`,copiedSome:(e,t)=>`${e} van ${t} rijen gekopieerd`};export{e as default};

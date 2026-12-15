@@ -1,0 +1,1 @@
+var e=`__check__`;export{e as t};

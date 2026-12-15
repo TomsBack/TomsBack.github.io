@@ -1,0 +1,1 @@
+var e={cancel:`Peruuta`,retry:`Yritä uudelleen`,loading:`Ladataan`,rangeFrom:`Alkaen`,rangeTo:`Asti`,clearFilter:`Tyhjennä suodatin`,filters:`Suodattimet`};export{e as default};

@@ -1,0 +1,1 @@
+import{c as e}from"./gridLocale-DI2dRbKu.js";var t={upTo:e=>`Up to ${e}`,upRow:`".." row`},n={upTo:e=>`Nahoru: ${e}`,upRow:`Řádek ".."`},r=()=>e().startsWith(`cs`)?n:t;export{r as useUpText};

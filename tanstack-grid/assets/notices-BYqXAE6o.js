@@ -1,0 +1,1 @@
+var e={toolbarFiltersFailed:`Не удалось открыть фильтры`,toolbarColumnChooserFailed:`Не удалось открыть выбор столбцов`,autofitFailed:`Не удалось подобрать ширину`,copyFailed:`Не удалось скопировать`,exportFailed:`Не удалось экспортировать`,copiedSome:(e,t)=>`Скопировано строк: ${e} из ${t}`};export{e as default};

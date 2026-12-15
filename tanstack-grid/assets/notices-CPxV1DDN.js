@@ -1,0 +1,1 @@
+var e={toolbarFiltersFailed:`Falha nos filtros`,toolbarColumnChooserFailed:`Falha no seletor de colunas`,autofitFailed:`Falha no ajuste`,copyFailed:`Falha ao copiar`,exportFailed:`Falha ao exportar`,copiedSome:(e,t)=>`${e} de ${t} linhas copiadas`};export{e as default};

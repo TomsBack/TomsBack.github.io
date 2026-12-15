@@ -1,0 +1,1 @@
+var e={toolbarFiltersFailed:`Error als filtres`,toolbarColumnChooserFailed:`Error al selector de columnes`,autofitFailed:`Error en l'ajust`,copyFailed:`No s'ha pogut copiar`,exportFailed:`No s'ha pogut exportar`,copiedSome:(e,t)=>`${e} de ${t} files copiades`};export{e as default};

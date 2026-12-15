@@ -1,0 +1,1 @@
+var e={toolbarFiltersFailed:`Filter fehlgeschlagen`,toolbarColumnChooserFailed:`Spaltenauswahl fehlgeschlagen`,autofitFailed:`Breitenanpassung fehlgeschlagen`,copyFailed:`Kopieren fehlgeschlagen`,exportFailed:`Export fehlgeschlagen`,copiedSome:(e,t)=>`${e} von ${t} Zeilen kopiert`};export{e as default};

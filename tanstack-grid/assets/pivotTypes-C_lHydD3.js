@@ -1,0 +1,1 @@
+var e=[`year`,`quarter`,`month`,`day`],t=(e,t)=>`${e}-${t}`,n=1e3,r=`\0other`,i={rows:[],columns:[],values:[]};export{t as a,r as i,n,e as r,i as t};

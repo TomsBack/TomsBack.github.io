@@ -1,0 +1,1 @@
+var e={cancel:`취소`,retry:`다시 시도`,loading:`불러오는 중`,rangeFrom:`시작`,rangeTo:`끝`,clearFilter:`필터 지우기`,filters:`필터`};export{e as default};

@@ -1,0 +1,46 @@
+var e=`export const meta = {
+    id: "team-planner",
+    title: "Team planner",
+    description:
+        "A sprint board and backlog as two linked grids. Drag a task onto another status, drag tasks between Backlog and Sprint, double-click a task to edit it in a form, or export the review comments to Excel.",
+    section: "Apps",
+    order: 6.5,
+    category: "Apps",
+    highlights: [
+        "Drag a To do task onto In progress",
+        "Drag a backlog task into the sprint",
+        "Double-click a task and clear its title",
+        "Shift+F2 on a cell, then Export to Excel",
+    ],
+    docs: [
+        "row-reordering#moving-rows-between-grids",
+        "rows#sticky-group-rows",
+        "editing#dialog-edit-mode",
+        "editing#cell-notes",
+    ],
+    features: [
+        "Grouping",
+        "Drag between groups",
+        "Rows between grids",
+        "Sticky group rows",
+        "Animated rows",
+        "Dialog editing",
+        "Validation",
+        "Cell notes",
+        "Excel comments",
+    ],
+    keywords: [
+        "rowTransfer",
+        "onRowsTransfer",
+        "rowReordering",
+        "groupRowsSticky",
+        "animateRows",
+        "editMode",
+        "cellNotes",
+        "onCellNotesChange",
+        "exportRows",
+        "Kanban",
+        "Drag and drop",
+    ],
+} as const;
+`;export{e as default};

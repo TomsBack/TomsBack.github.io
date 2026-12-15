@@ -1,0 +1,1 @@
+var e={toolbarFiltersFailed:`Не ўдалося адкрыць фільтры`,toolbarColumnChooserFailed:`Не ўдалося адкрыць выбар слупкоў`,autofitFailed:`Не ўдалося падагнаць шырыню`,copyFailed:`Не ўдалося скапіяваць`,exportFailed:`Не ўдалося экспартаваць`,copiedSome:(e,t)=>`Скапіявана радкоў: ${e} з ${t}`};export{e as default};

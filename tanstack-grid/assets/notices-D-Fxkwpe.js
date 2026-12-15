@@ -1,0 +1,1 @@
+var e={toolbarFiltersFailed:`Filtera kunne ikkje opnast`,toolbarColumnChooserFailed:`Kolonneveljaren kunne ikkje opnast`,autofitFailed:`Tilpassing av breidd mislukkast`,copyFailed:`Kopiering mislukkast`,exportFailed:`Eksport mislukkast`,copiedSome:(e,t)=>`Kopierte ${e} av ${t} rader`};export{e as default};

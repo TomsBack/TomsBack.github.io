@@ -1,0 +1,1 @@
+import{r as e}from"./excelFilterTypes-Dn0CR-Cn.js";var t=t=>t.columnDef.meta?.filterType===e.Number;export{t};

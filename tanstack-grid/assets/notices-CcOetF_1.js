@@ -1,0 +1,1 @@
+var e={toolbarFiltersFailed:`Échec des filtres`,toolbarColumnChooserFailed:`Échec du choix des colonnes`,autofitFailed:`Échec de l'ajustement`,copyFailed:`Échec de la copie`,exportFailed:`Échec de l'export`,copiedSome:(e,t)=>`${e} lignes copiées sur ${t}`};export{e as default};

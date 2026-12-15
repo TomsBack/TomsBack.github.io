@@ -1,0 +1,1 @@
+var e=new WeakMap,t=new Set,n=()=>{for(let e of t)e()},r=(t,r)=>(e.set(t,r),n(),()=>{e.get(t)===r&&(e.delete(t),n())}),i=t=>e.get(t),a=e=>(t.add(e),()=>void t.delete(e));export{r as n,a as r,i as t};

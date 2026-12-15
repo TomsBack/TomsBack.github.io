@@ -1,0 +1,1 @@
+var e={cancel:`Cancel·la`,retry:`Torna-ho a provar`,loading:`Carregant`,rangeFrom:`Des de`,rangeTo:`Fins a`,clearFilter:`Esborra el filtre`,filters:`Filtres`};export{e as default};

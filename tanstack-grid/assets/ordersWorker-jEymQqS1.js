@@ -1,0 +1,1 @@
+typeof SharedArrayBuffer<`u`&&globalThis.crossOriginIsolated;

@@ -1,0 +1,1 @@
+var e={cancel:`取消`,retry:`重试`,loading:`正在加载`,rangeFrom:`从`,rangeTo:`到`,clearFilter:`清除筛选`,filters:`筛选`};export{e as default};

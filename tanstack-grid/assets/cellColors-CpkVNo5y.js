@@ -1,0 +1,1 @@
+var e={primary:`var(--tg-accent, #1976d2)`,success:`var(--tg-success, #2e7d32)`,warning:`var(--tg-warning, #ed6c02)`,error:`var(--tg-error, #d32f2f)`,info:`var(--tg-info, #0288d1)`,default:`var(--tg-muted, oklch(55.1% 0.027 264.364))`},t=t=>e[t]??t,n=(e,t)=>`color-mix(in srgb, ${e} ${t}%, transparent)`;export{t as n,n as r,e as t};

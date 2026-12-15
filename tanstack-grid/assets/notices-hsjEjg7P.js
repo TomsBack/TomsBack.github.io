@@ -1,0 +1,1 @@
+var e={toolbarFiltersFailed:`טעינת המסננים נכשלה`,toolbarColumnChooserFailed:`טעינת בורר העמודות נכשלה`,autofitFailed:`ההתאמה האוטומטית נכשלה`,copyFailed:`ההעתקה נכשלה`,exportFailed:`הייצוא נכשל`,copiedSome:(e,t)=>`הועתקו ${e} מתוך ${t} שורות`};export{e as default};
