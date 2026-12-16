@@ -1,0 +1,1 @@
+var e={toolbarFiltersFailed:`Не вдалося відкрити фільтри`,toolbarColumnChooserFailed:`Не вдалося відкрити вибір стовпців`,autofitFailed:`Не вдалося підібрати ширину`,copyFailed:`Не вдалося скопіювати`,exportFailed:`Не вдалося експортувати`,copiedSome:(e,t)=>`Скопійовано рядків: ${e} з ${t}`};export{e as default};

@@ -1,0 +1,1 @@
+var e={toolbarFiltersFailed:`Det gick inte att öppna filtren`,toolbarColumnChooserFailed:`Det gick inte att öppna kolumnväljaren`,autofitFailed:`Automatisk anpassning misslyckades`,copyFailed:`Det gick inte att kopiera`,exportFailed:`Exporten misslyckades`,copiedSome:(e,t)=>`Kopierade ${e} av ${t} rader`};export{e as default};

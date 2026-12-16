@@ -1,0 +1,1 @@
+export{GridFooter,GridPagination,n as default}from"./dist-BNDzk5c7.js";

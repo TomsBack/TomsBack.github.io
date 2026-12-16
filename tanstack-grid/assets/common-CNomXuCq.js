@@ -1,0 +1,1 @@
+var e={cancel:`Отказ`,retry:`Опитайте отново`,loading:`Зареждане`,rangeFrom:`От`,rangeTo:`До`,clearFilter:`Изчистване на филтъра`,filters:`Филтри`};export{e as default};

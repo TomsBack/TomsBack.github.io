@@ -1,0 +1,1 @@
+import{t as e}from"./cells-DrTPPJF7.js";import{i as t}from"./gridLocale-CXOHdJaf.js";import{n}from"./gridText-BForP0wB.js";var r=new WeakMap,i=i=>{let a=t(i),o=r.get(a);return o||r.set(a,o=n(i,e).t),o};export{i as t};

@@ -1,0 +1,1 @@
+var e=(e,t)=>e===null||(e===void 0?!t:typeof e==`number`&&e!==e||e instanceof Date&&e.getTime()!==e.getTime());export{e as t};

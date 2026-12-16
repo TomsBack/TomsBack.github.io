@@ -1,0 +1,1 @@
+var e=`auto-generated-group-node-root`,t=e=>e.options.tgGroupExtras;export{t as n,e as t};

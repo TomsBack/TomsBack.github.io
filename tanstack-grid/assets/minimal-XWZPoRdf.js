@@ -1,0 +1,1 @@
+import{t as e}from"./src-C4wZboqx.js";import{a as t,r as n}from"./columns-jilLLL8P.js";import{makeEmployees as r}from"./d1-employees-CdGTl52R.js";import{Ml as i}from"./vendor-mui-CMgjjMdh.js";var a=i(),o=r(100),s=[n(`id`,{header:`ID`,size:80}),t(`name`),t(`department`),t(`city`)];function c(){return(0,a.jsx)(e,{data:o,columns:s})}export{c as default};

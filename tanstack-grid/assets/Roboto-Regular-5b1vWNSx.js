@@ -1,0 +1,1 @@
+var e=`/tanstack-grid/assets/Roboto-Bold-D9plYbeK.woff`,t=`/tanstack-grid/assets/Roboto-Regular-BX5l9hRW.woff`;export{e as n,t};

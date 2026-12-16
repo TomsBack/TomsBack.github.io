@@ -1,0 +1,1 @@
+var e=e=>e===1?`row`:`rows`,t=e=>e===1?`cell`:`cells`;export{t as n,e as t};

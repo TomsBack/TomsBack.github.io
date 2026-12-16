@@ -1,1 +1,0 @@
-import{r as e}from"./csCZ-BBZCJD7_.js";var t={toolbarFiltersFailed:`Filtry se nenačetly`,toolbarColumnChooserFailed:`Výběr sloupců se nenačetl`,autofitFailed:`Přizpůsobení šířky selhalo`,copyFailed:`Kopírování selhalo`,exportFailed:`Export selhal`,copiedSome:(t,n,r)=>`Zkopírováno ${t} z ${n} ${e(r)}`};export{t as default};

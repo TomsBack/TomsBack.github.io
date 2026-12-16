@@ -1,0 +1,1 @@
+import{o as e,t}from"./excelFilterTypes-kyOVqkhD.js";var n=1,r=()=>n++,i=e=>{if(Number.isFinite(e.id)&&e.id>=n&&(n=Math.floor(e.id)+1),e.kind===`group`)for(let t of e.children)i(t)},a=(e,n,i)=>({kind:`rule`,id:r(),field:e,type:n,choice:i,value:i===t.Between?[``,``]:``}),o=(t=e.And,n=[])=>({kind:`group`,id:r(),combinator:t,children:n});export{r as i,i as n,o as r,a as t};

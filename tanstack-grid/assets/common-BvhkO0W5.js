@@ -1,0 +1,1 @@
+var e={cancel:`Mégse`,retry:`Újra`,loading:`Betöltés`,rangeFrom:`Ettől`,rangeTo:`Eddig`,clearFilter:`Szűrő törlése`,filters:`Szűrők`};export{e as default};

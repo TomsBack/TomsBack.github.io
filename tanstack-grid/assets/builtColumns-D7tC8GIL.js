@@ -1,0 +1,1 @@
+var e=(e,t)=>{if(!t?.length)return 0;let n=e.getAllFlatColumnsById(),r=0;for(let e of t)n[e.id]&&r++;return r};export{e as t};

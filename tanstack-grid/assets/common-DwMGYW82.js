@@ -1,0 +1,1 @@
+var e={cancel:`ยกเลิก`,retry:`ลองอีกครั้ง`,loading:`กำลังโหลด`,rangeFrom:`จาก`,rangeTo:`ถึง`,clearFilter:`ล้างตัวกรอง`,filters:`ตัวกรอง`};export{e as default};

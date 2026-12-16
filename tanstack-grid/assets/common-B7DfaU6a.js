@@ -1,0 +1,1 @@
+var e={cancel:`Annuler`,retry:`Réessayer`,loading:`Chargement`,rangeFrom:`De`,rangeTo:`À`,clearFilter:`Effacer le filtre`,filters:`Filtres`};export{e as default};

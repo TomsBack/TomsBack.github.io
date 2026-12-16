@@ -1,0 +1,1 @@
+var e=e=>!e?.columnDef?.meta?.disableReorder,t=e=>{let t=null;for(let n of e)n.columnDef.meta?.tooltip&&(t??=new Set).add(n.id);return t};export{t as n,e as t};

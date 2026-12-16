@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-9C0vUP4u.js";var t=e({EN_COMMON:()=>n,default:()=>r}),n={id:`common`,text:{cancel:`Cancel`,retry:`Retry`,loading:`Loading`,rangeFrom:`From`,rangeTo:`To`,clearFilter:`Clear filter`,filters:`Filters`}},r=n.text;export{n,t};

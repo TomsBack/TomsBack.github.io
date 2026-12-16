@@ -1,0 +1,1 @@
+var e={id:`notices`,text:{toolbarFiltersFailed:`Filters failed`,toolbarColumnChooserFailed:`Column chooser failed`,autofitFailed:`Autofit failed`,copyFailed:`Copy failed`,exportFailed:`Export failed`,copiedSome:(e,t)=>`Copied ${e} of ${t} rows`}},t=e.text;export{e as EN_NOTICES,t as default};

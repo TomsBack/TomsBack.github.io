@@ -1,0 +1,1 @@
+var e={toolbarFiltersFailed:`Filtre kunne ikke åbnes`,toolbarColumnChooserFailed:`Kolonnevælgeren kunne ikke åbnes`,autofitFailed:`Automatisk tilpasning mislykkedes`,copyFailed:`Kopiering mislykkedes`,exportFailed:`Eksport mislykkedes`,copiedSome:(e,t)=>`Kopierede ${e} af ${t} rækker`};export{e as default};

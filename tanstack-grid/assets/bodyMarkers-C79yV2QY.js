@@ -1,0 +1,1 @@
+var e=`data-tg-pinned`,t=`tg-row-scrolls`;export{t as n,e as t};

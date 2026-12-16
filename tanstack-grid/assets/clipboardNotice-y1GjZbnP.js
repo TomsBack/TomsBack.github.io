@@ -1,1 +1,0 @@
-import{a as e}from"./gridLocale-DI2dRbKu.js";var t=`tg-clipboard-copied`,n=({ok:t,copied:n,total:r,superseded:i},a,o)=>{i||t&&n>=r||e().then(e=>e.notifyCopyText(a,t?n:-1,r,o))};export{n,t};

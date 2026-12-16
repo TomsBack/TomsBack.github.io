@@ -1,0 +1,1 @@
+var e={cancel:`Anulare`,retry:`Reîncercați`,loading:`Se încarcă`,rangeFrom:`De la`,rangeTo:`Până la`,clearFilter:`Ștergeți filtrul`,filters:`Filtre`};export{e as default};

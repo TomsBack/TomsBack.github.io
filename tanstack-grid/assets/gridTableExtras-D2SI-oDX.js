@@ -1,0 +1,1 @@
+var e=e=>e.options;export{e as t};

@@ -1,0 +1,1 @@
+var e={toolbarFiltersFailed:`فلٹرز لوڈ نہیں ہوئے`,toolbarColumnChooserFailed:`کالم منتخب کنندہ لوڈ نہیں ہوا`,autofitFailed:`خودکار فٹ ناکام رہا`,copyFailed:`کاپی ناکام رہی`,exportFailed:`برآمد ناکام رہی`,copiedSome:(e,t)=>`${t} میں سے ${e} قطاریں کاپی ہوئیں`};export{e as default};

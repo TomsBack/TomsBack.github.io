@@ -1,0 +1,1 @@
+var e={toolbarFiltersFailed:`Ekki tókst að opna síur`,toolbarColumnChooserFailed:`Ekki tókst að opna dálkaval`,autofitFailed:`Sjálfvirk aðlögun mistókst`,copyFailed:`Afritun mistókst`,exportFailed:`Útflutningur mistókst`,copiedSome:(e,t)=>`Afritaði ${e} af ${t} röðum`};export{e as default};

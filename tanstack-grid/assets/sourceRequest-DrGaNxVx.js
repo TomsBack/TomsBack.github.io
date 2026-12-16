@@ -1,0 +1,1 @@
+var e=e=>{let t=e.quickFilter?{sorting:e.sorting,columnFilters:e.columnFilters,quickFilter:e.quickFilter,quickFilterColumns:e.quickFilterColumns,...e.quickFilterRegex&&{quickFilterRegex:!0}}:{sorting:e.sorting,columnFilters:e.columnFilters};return e.ignoreDiacritics&&(t.ignoreDiacritics=!0),t};export{e as t};

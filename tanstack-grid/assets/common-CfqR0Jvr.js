@@ -1,0 +1,1 @@
+var e={cancel:`Hætta við`,retry:`Reyna aftur`,loading:`Hleð`,rangeFrom:`Frá`,rangeTo:`Til`,clearFilter:`Hreinsa síu`,filters:`Síur`};export{e as default};

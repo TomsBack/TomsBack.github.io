@@ -1,0 +1,1 @@
+var e={cancel:`İptal`,retry:`Yeniden dene`,loading:`Yükleniyor`,rangeFrom:`Başlangıç`,rangeTo:`Bitiş`,clearFilter:`Filtreyi temizle`,filters:`Filtreler`};export{e as default};

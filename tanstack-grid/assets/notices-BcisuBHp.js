@@ -1,0 +1,1 @@
+import{Ot as e}from"./dist-BNDzk5c7.js";var t={toolbarFiltersFailed:`Filtry nie powiodły się`,toolbarColumnChooserFailed:`Wybór kolumn nie powiódł się`,autofitFailed:`Dopasowanie nie powiodło się`,copyFailed:`Kopiowanie nie powiodło się`,exportFailed:`Eksport nie powiódł się`,copiedSome:(t,n,r)=>`Skopiowano ${t} z ${n} ${e(r)}`};export{t as default};

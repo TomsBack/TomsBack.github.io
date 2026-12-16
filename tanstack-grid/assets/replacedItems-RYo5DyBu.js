@@ -1,0 +1,1 @@
+var e=new WeakMap,t=(t,n,r)=>{e.set(t,{base:n,indexes:r})},n=t=>e.get(t);export{t as n,n as t};

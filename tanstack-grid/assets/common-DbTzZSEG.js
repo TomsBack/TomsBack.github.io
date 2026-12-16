@@ -1,0 +1,1 @@
+var e={cancel:`キャンセル`,retry:`再試行`,loading:`読み込み中`,rangeFrom:`開始`,rangeTo:`終了`,clearFilter:`フィルターをクリア`,filters:`フィルター`};export{e as default};

@@ -1,0 +1,1 @@
+var e={importButton:`가져오기`,importDropPrompt:`가져올 파일을 여기에 놓으세요`,importSheets:`시트`,importSheetRows:(e,t)=>`${t}개 행`,importRowsRead:`읽은 행`,importFailed:e=>`가져오지 못했습니다: ${e}`,importNeedFormat:`.xlsx, .csv 또는 .tsv 파일이 필요합니다`,importPasswordProtected:`비밀번호로 보호된 파일입니다`,importCancel:`취소`,importClose:`닫기`};export{e as default};

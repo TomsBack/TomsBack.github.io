@@ -1,0 +1,1 @@
+var e={loadFailed:`載入失敗`,progressLoadingRows:`正在載入列`,progressBuildingIndexes:`正在建立索引`,progressIndexing:`正在編製索引`,progressLoadingCache:`正在載入快取`,progressSaving:`正在儲存`,progressRemainingRows:`剩餘列數`,progressReady:`就緒`,loadingGroup:`正在載入群組`,progressPreparing:`正在準備資料`,refreshFailed:`重新整理失敗`,openElsewhere:`已在其他分頁中開啟`};export{e as default};

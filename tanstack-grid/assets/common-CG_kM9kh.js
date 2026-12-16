@@ -1,0 +1,1 @@
+var e={cancel:`Zrušit`,retry:`Zkusit znovu`,loading:`Načítání`,rangeFrom:`Od`,rangeTo:`Do`,clearFilter:`Vymazat filtr`,filters:`Filtry`};export{e as default};

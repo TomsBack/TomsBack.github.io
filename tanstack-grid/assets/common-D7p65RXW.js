@@ -1,0 +1,1 @@
+var e={cancel:`বাতিল`,retry:`আবার চেষ্টা করুন`,loading:`লোড হচ্ছে`,rangeFrom:`থেকে`,rangeTo:`পর্যন্ত`,clearFilter:`ফিল্টার মুছুন`,filters:`ফিল্টার`};export{e as default};

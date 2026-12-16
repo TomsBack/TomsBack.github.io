@@ -1,1 +1,0 @@
-import{t as e}from"./src-Toda-kG_.js";import{a as t,r as n}from"./columns-4dFMIDDk.js";import{makeEmployees as r}from"./d1-employees-CdGTl52R.js";import{Ml as i}from"./vendor-mui-Cfuejq2F.js";var a=i(),o=r(100),s=[n(`id`,{header:`ID`,size:80}),t(`name`),t(`department`),t(`city`)];function c(){return(0,a.jsx)(e,{data:o,columns:s})}export{c as default};

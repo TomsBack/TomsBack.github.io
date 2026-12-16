@@ -1,0 +1,1 @@
+var e={toolbarFiltersFailed:`Τα φίλτρα απέτυχαν`,toolbarColumnChooserFailed:`Η επιλογή στηλών απέτυχε`,autofitFailed:`Το αυτόματο πλάτος απέτυχε`,copyFailed:`Η αντιγραφή απέτυχε`,exportFailed:`Η εξαγωγή απέτυχε`,copiedSome:(e,t)=>`Αντιγράφηκαν ${e} από ${t} γραμμές`};export{e as default};

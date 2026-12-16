@@ -1,0 +1,1 @@
+var e={toolbarFiltersFailed:`Филтрите не успеаја да се отворат`,toolbarColumnChooserFailed:`Изборникот на колони не успеа да се отвори`,autofitFailed:`Автоматското прилагодување не успеа`,copyFailed:`Копирањето не успеа`,exportFailed:`Извозот не успеа`,copiedSome:(e,t)=>`Копирани се ${e} од ${t} редови`};export{e as default};

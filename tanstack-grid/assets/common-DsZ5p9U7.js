@@ -1,0 +1,1 @@
+var e={cancel:`منسوخ کریں`,retry:`دوبارہ کوشش کریں`,loading:`لوڈ ہو رہا ہے`,rangeFrom:`سے`,rangeTo:`تک`,clearFilter:`فلٹر صاف کریں`,filters:`فلٹرز`};export{e as default};

@@ -1,0 +1,1 @@
+var e={cancel:`Utzi`,retry:`Saiatu berriro`,loading:`Kargatzen`,rangeFrom:`Hemendik`,rangeTo:`Honaino`,clearFilter:`Garbitu iragazkia`,filters:`Iragazkiak`};export{e as default};

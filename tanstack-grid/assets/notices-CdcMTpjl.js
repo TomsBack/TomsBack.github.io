@@ -1,0 +1,1 @@
+import{wt as e}from"./dist-BNDzk5c7.js";var t={toolbarFiltersFailed:`Filtre zlyhali`,toolbarColumnChooserFailed:`Výber stĺpcov zlyhal`,autofitFailed:`Prispôsobenie šírky zlyhalo`,copyFailed:`Kopírovanie zlyhalo`,exportFailed:`Export zlyhal`,copiedSome:(t,n,r)=>`Skopírované ${t} z ${n} ${e(r)}`};export{t as default};

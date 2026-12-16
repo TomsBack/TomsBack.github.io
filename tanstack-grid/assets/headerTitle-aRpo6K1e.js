@@ -1,0 +1,1 @@
+var e=e=>{let t=e.columnDef.header;if(typeof t==`string`)return t;let n=e.columnDef.meta?.title;return typeof n==`function`?n(e.table):n??e.id},t=t=>typeof t.columnDef.header==`function`?e(t):void 0;export{t as n,e as t};

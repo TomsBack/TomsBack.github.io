@@ -1,0 +1,1 @@
+var e={cancel:`Odustani`,retry:`Pokušaj ponovno`,loading:`Učitavanje`,rangeFrom:`Od`,rangeTo:`Do`,clearFilter:`Očisti filtar`,filters:`Filtri`};export{e as default};

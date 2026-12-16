@@ -1,0 +1,1 @@
+var e=`MuiTableRow-root MuiTableRow-hover tg-plain-row`,t=`${e} Mui-selected`,n=`MuiTableCell-root MuiTableCell-body tg-plain-cell`,r=`MuiCheckbox-root MuiCheckbox-colorPrimary MuiCheckbox-sizeMedium tg-select-box tg-plain-check`,i=`${r} Mui-checked`,a=`${r} MuiCheckbox-indeterminate`,o=(e,t)=>t?`${e} ${t}`:e;export{o as a,n as i,e as n,r as o,i as r,t as s,a as t};

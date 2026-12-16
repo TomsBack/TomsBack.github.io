@@ -1,0 +1,1 @@
+var e=`tg:grouping-zone`,t=`tg:grouping-chip:`,n=e=>typeof e==`string`&&e.startsWith(`tg:grouping-chip:`),r=e=>e.slice(17);export{t as i,n,r,e as t};

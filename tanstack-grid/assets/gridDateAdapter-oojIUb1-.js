@@ -1,0 +1,1 @@
+var e,t=t=>{e=t},n=()=>e,r=t=>e&&typeof t==`object`&&t&&!(t instanceof Date)?e.of(t):void 0,i=e=>{if(e instanceof Date)return e.getTime();let t=r(e);return t?t.toEpochMs(e):NaN},a=e=>e instanceof Date||!!r(e);export{t as i,i as n,n as r,a as t};

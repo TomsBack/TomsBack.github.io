@@ -1,0 +1,1 @@
+var e={toolbarFiltersFailed:`Filtreler açılamadı`,toolbarColumnChooserFailed:`Sütun seçici açılamadı`,autofitFailed:`Genişlik ayarlanamadı`,copyFailed:`Kopyalanamadı`,exportFailed:`Dışa aktarılamadı`,copiedSome:(e,t)=>`${t} satırdan ${e} tanesi kopyalandı`};export{e as default};

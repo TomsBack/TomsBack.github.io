@@ -1,0 +1,1 @@
+var e=new WeakMap,t=(t,n,r,i=`center`)=>{e.set(t,{page:n,index:r,align:i}),t.setPageIndex(n)},n=(t,n)=>{let r=e.get(t);return e.delete(t),r?.page===n?r:void 0};export{t as n,n as t};

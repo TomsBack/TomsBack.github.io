@@ -1,0 +1,1 @@
+import{i as e}from"./rolldown-runtime-9C0vUP4u.js";import{y as t}from"./vendor-dnd-B-EVtwYg.js";var n=e(t(),1),r=e=>{let t=(0,n.useRef)(e);return t.current=e,t};export{r as t};

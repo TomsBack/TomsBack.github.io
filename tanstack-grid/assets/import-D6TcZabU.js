@@ -1,0 +1,1 @@
+var e={importButton:`匯入`,importDropPrompt:`拖放檔案以匯入`,importSheets:`工作表`,importSheetRows:(e,t)=>`${t} 列`,importRowsRead:`已讀取列數`,importFailed:e=>`匯入失敗：${e}`,importNeedFormat:`需要 .xlsx、.csv 或 .tsv 檔案`,importPasswordProtected:`檔案受密碼保護`,importCancel:`取消`,importClose:`關閉`};export{e as default};

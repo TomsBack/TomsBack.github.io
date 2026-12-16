@@ -1,0 +1,1 @@
+var e={toolbarFiltersFailed:`Filtrele nu au putut fi deschise`,toolbarColumnChooserFailed:`Selectorul de coloane nu a putut fi deschis`,autofitFailed:`Potrivirea automată a eșuat`,copyFailed:`Copierea a eșuat`,exportFailed:`Exportul a eșuat`,copiedSome:(e,t)=>`Copiat: ${e} din ${t} rânduri`};export{e as default};

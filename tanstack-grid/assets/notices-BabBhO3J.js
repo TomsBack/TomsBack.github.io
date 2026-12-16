@@ -1,0 +1,1 @@
+var e={toolbarFiltersFailed:`Errorea iragazkietan`,toolbarColumnChooserFailed:`Errorea zutabe-hautatzailean`,autofitFailed:`Errorea doikuntzan`,copyFailed:`Ezin izan da kopiatu`,exportFailed:`Ezin izan da esportatu`,copiedSome:(e,t)=>`${e} / ${t} errenkada kopiatu dira`};export{e as default};

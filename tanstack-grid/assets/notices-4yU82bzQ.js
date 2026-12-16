@@ -1,0 +1,1 @@
+var e={toolbarFiltersFailed:`ফিল্টার কাজ করেনি`,toolbarColumnChooserFailed:`কলাম নির্বাচক কাজ করেনি`,autofitFailed:`স্বয়ংক্রিয় মাপ ঠিক করা যায়নি`,copyFailed:`কপি করা যায়নি`,exportFailed:`এক্সপোর্ট করা যায়নি`,copiedSome:(e,t)=>`${t}টি সারির মধ্যে ${e}টি কপি হয়েছে`};export{e as default};
