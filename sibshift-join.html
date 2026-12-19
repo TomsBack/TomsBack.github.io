@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="robots" content="noindex" />
+    <title>Join a Sibshift circle</title>
+    <style>
+      :root { color-scheme: light dark; --bg: #e8f0f7; --card: #ffffff; --text: #13253a; --muted: #44576c; --accent: #ffc93c; --ink: #13253a; --link: #1d4f91; --line: #c2d0dd; }
+      @media (prefers-color-scheme: dark) { :root { --bg: #0e1620; --card: #17212d; --text: #eaf1f8; --muted: #a6b6c7; --accent: #ffd25e; --link: #8db9f2; --line: #2d3d52; } }
+      body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: var(--bg); color: var(--text);
+        font: 17px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+      main { width: min(26rem, calc(100% - 48px)); padding: 32px 0; text-align: center; }
+      .box { display: inline-grid; grid-template-columns: 1fr 1fr; gap: 6px; width: 72px; height: 72px; margin-bottom: 16px; }
+      .box i { border-radius: 8px; border: 2px solid var(--line); background: var(--card); }
+      .box i:first-child { background: var(--accent); border-color: var(--accent); }
+      h1 { font-size: 1.8rem; line-height: 1.2; margin: 0 0 8px; letter-spacing: -0.01em; }
+      p { color: var(--muted); margin: 0 0 24px; }
+      a.button { display: block; padding: 18px 24px; border-radius: 999px; background: var(--accent); color: var(--ink);
+        font-weight: 800; text-decoration: none; font-size: 1.1rem; }
+      a.link { display: inline-block; margin-top: 18px; color: var(--link); font-weight: 600; }
+      .bad { display: none; }
+      body.invalid .good { display: none; }
+      body.invalid .bad { display: block; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="box" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <div class="good">
+        <h1 id="title">Join the family circle</h1>
+        <p id="from">Sibshift opens with the invite. Nothing on this page leaves the phone.</p>
+        <a class="button" id="open" href="sibshift://join">Open in Sibshift</a>
+        <a class="link" id="store" href="https://tomsback.github.io/sibshift-help.html">Get Sibshift</a>
+      </div>
+      <div class="bad">
+        <h1>This invite link is incomplete</h1>
+        <p>Ask for a new invite from the Family tab in Sibshift.</p>
+      </div>
+    </main>
+    <script>
+      // The invite rides in the URL fragment, which browsers never send to a server. This page only hands it to the app.
+      (function () {
+        var hash = location.hash.slice(1);
+        if (!/^[A-Za-z0-9_-]{40,2000}$/.test(hash)) {
+          document.body.className = 'invalid';
+          return;
+        }
+        var target = 'sibshift://join#' + hash;
+        document.getElementById('open').href = target;
+        setTimeout(function () { location.href = target; }, 300);
+      })();
+    </script>
+  </body>
+</html>
